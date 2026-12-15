@@ -6,7 +6,7 @@
 
 This is a library with Scala utilities for Computer Science teaching. The library is maintained by Björn Regnell at Lund University, Sweden. Contributions are welcome!
 
-* The api **documentation** is available here: http://cs.lth.se/pgk/api/
+* The api **documentation** is available here: https://lunduniversity.github.io/pgk/api/
 
 * You can find code **examples** here: [src/main/scala/introprog/examples](https://github.com/lunduniversity/introprog-scalalib/tree/master/src/main/scala/introprog/examples)
 
@@ -45,7 +45,7 @@ You should see green text in a new window after executing:
 ```
 scala-cli run .
 ```
-See: [api documentation for PixelWindow](https://fileadmin.cs.lth.se/pgk/api/api/introprog/PixelWindow.html) for more things you can do with a PixelWindow.
+See: [api documentation for PixelWindow](https://lunduniversity.github.io/pgk/api/introprog/PixelWindow.html) for more things you can do with a PixelWindow.
 
 You can also give the `introprog` dependency directly at the command line, instead of the `using dep` directive:
 ```
@@ -84,7 +84,7 @@ sbt> console
 scala> val w = new introprog.PixelWindow()
 scala> w.fill(100,100,100,100,java.awt.Color.red)
 ```
-See: [api documentation for PixelWindow](https://fileadmin.cs.lth.se/pgk/api/api/introprog/PixelWindow.html)
+See: [api documentation for PixelWindow](https://lunduniversity.github.io/pgk/api/introprog/PixelWindow.html)
 
 ### Using introprog with older Scala versions
 

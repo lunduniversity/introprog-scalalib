@@ -63,7 +63,7 @@ You should see green text in a new window after executing:
 ```
 scala-cli run .
 ```
-See: [api documentation for PixelWindow](https://fileadmin.cs.lth.se/pgk/api/api/introprog/PixelWindow.html)
+See: [api documentation for PixelWindow](introprog/PixelWindow.html)
 
 ### Using sbt
 
